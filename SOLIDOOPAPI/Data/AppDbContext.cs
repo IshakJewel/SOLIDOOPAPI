@@ -4,7 +4,6 @@ using Microsoft.EntityFrameworkCore;
 using SOLIDOOPAPI.Entities;
 
 namespace SOLIDOOPAPI.Data;
-
 public partial class AppDbContext : DbContext
 {
     public AppDbContext()
