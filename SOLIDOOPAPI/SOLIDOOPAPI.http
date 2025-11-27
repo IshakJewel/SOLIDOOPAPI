@@ -1,0 +1,6 @@
+@SOLIDOOPAPI_HostAddress = http://localhost:5230
+
+GET {{SOLIDOOPAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
